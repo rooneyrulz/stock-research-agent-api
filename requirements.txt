@@ -99,7 +99,7 @@ portalocker==2.7.0
 posthog==5.4.0
 propcache==0.5.2
 protobuf==6.33.6
-pyarrow==25.0.1
+pyarrow==26.0.1
 pybase64==1.5.0
 pycparser==3.0
 pydantic==2.12.5
